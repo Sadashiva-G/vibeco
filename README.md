@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NoteNest
 
 A modern, real-time note-taking web application built with **Express.js**, **Server-Sent Events (SSE)**, and **React**.
@@ -120,3 +121,6 @@ npm start
 ```bash
 npm test
 ```
+=======
+# vibeco
+>>>>>>> b51d2f04ad2c8580da7c12e07dc1f8e7d413ce8c
