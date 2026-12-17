@@ -1,0 +1,75 @@
+[
+  {
+    "id": "seed-welcome-notenest",
+    "title": "Welcome to NoteNest",
+    "content": "# Your Live Markdown Workspace\n\nOrganize thoughts, daily routines, and project plans with **real-time multi-tab sync**.\n\n- Pin important notes to keep them at the top\n- Switch between **Edit** and **Preview** modes\n- Click any tag chip below to filter instantly\n- Download individual notes or your entire board as **PDF** or **.md**",
+    "tags": [
+      "welcome",
+      "guide",
+      "markdown"
+    ],
+    "colour": "plum",
+    "pinned": true,
+    "createdAt": "2026-12-17T13:35:41.892Z"
+  },
+  {
+    "id": "seed-daily-routine",
+    "title": "Morning Focus Routine",
+    "content": "## Start Strong\n\n- 07:00 Hydrate & stretch for 10 mins\n- 07:20 Review top **3 priorities** for today\n- 08:00 Deep work block *(no notifications)*",
+    "tags": [
+      "routine",
+      "wellness"
+    ],
+    "colour": "amber",
+    "pinned": true,
+    "createdAt": "2026-12-17T14:35:41.895Z"
+  },
+  {
+    "id": "seed-groceries",
+    "title": "Weekend Groceries",
+    "content": "# Groceries\n\n- Fresh milk\n- Sourdough bread\n- Avocados & spinach\n- Ground coffee beans\n- Dark chocolate",
+    "tags": [
+      "shopping",
+      "home"
+    ],
+    "colour": "teal",
+    "pinned": false,
+    "createdAt": "2026-12-17T15:35:41.895Z"
+  },
+  {
+    "id": "seed-sprint-notes",
+    "title": "API & Live Sync Checklist",
+    "content": "### Engineering Milestones\n\n- `POST /notes` validates non-empty titles\n- `PUT /notes/:id` handles missing IDs cleanly with **404**\n- `DELETE /notes/:id` prevents silent double-deletes\n- Server-Sent Events push updates across open tabs in real time",
+    "tags": [
+      "work",
+      "engineering"
+    ],
+    "colour": "sky",
+    "pinned": false,
+    "createdAt": "2026-12-17T16:35:41.895Z"
+  },
+  {
+    "id": "seed-reading-list",
+    "title": "Book Quotes & Ideas",
+    "content": "> \"Simplicity is about subtracting the obvious and adding the meaningful.\"\n\n*Next up:* Designing Data-Intensive Applications — Chapter 5.",
+    "tags": [
+      "ideas",
+      "reading"
+    ],
+    "colour": "sage",
+    "pinned": false,
+    "createdAt": "2026-12-17T17:35:41.895Z"
+  },
+  {
+    "id": "seed-quick-reminder",
+    "title": "Design Review at 4 PM",
+    "content": "Share updated masonry card colour swatches and test mobile drawer spacing.",
+    "tags": [
+      "work",
+      "design"
+    ],
+    "colour": "coral",
+    "pinned": false,
+    "createdAt": "2026-12-17T18:05:41.895Z"
+  }
+]
